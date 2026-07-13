@@ -1,0 +1,359 @@
+/*
+ * Alpha Alert & Hedge Monitor - Application Theme
+ * A dark, colorful theme designed for an at-a-glance trading dashboard.
+ */
+
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-base: #1b1f2a;
+    -fx-background: #14171f;
+    -fx-control-inner-background: #1f2430;
+    -fx-accent: #1D9E75;
+    -fx-default-button: #1D9E75;
+    -fx-focus-color: #378ADD;
+    -fx-text-fill: #E6E8EE;
+}
+
+.bg-root {
+    -fx-background-color: linear-gradient(to bottom right, #14171f, #1a1f2c);
+}
+
+/* === Header === */
+.app-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+}
+
+.app-subtitle {
+    -fx-font-size: 11px;
+    -fx-text-fill: #8B93A7;
+}
+
+.status-text {
+    -fx-font-size: 11px;
+    -fx-text-fill: #6E7689;
+}
+
+/* === Metric cards === */
+.metric-card {
+    -fx-background-color: #1f2430;
+    -fx-background-radius: 10px;
+    -fx-padding: 10 14;
+    -fx-border-color: #2A3040;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1px;
+}
+
+.metric-label {
+    -fx-font-size: 10px;
+    -fx-text-fill: #8B93A7;
+    -fx-font-weight: bold;
+}
+
+.metric-value {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+}
+
+.metric-value.positive { -fx-text-fill: #1D9E75; }
+.metric-value.negative { -fx-text-fill: #E24B4A; }
+.metric-value.accent   { -fx-text-fill: #7F77DD; }
+.metric-value.warn     { -fx-text-fill: #E0A642; }
+
+/* === Buttons === */
+.button {
+    -fx-background-color: #2A3040;
+    -fx-text-fill: #E6E8EE;
+    -fx-background-radius: 8px;
+    -fx-padding: 6 14;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+    -fx-border-color: #394154;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1px;
+}
+.button:hover {
+    -fx-background-color: #394154;
+}
+
+.button-primary {
+    -fx-background-color: #1D9E75;
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: #1D9E75;
+    -fx-font-weight: bold;
+}
+.button-primary:hover {
+    -fx-background-color: #24B98A;
+}
+
+.button-hedge {
+    -fx-border-color: #7F77DD;
+    -fx-text-fill: #B7B2F3;
+}
+.button-hedge:hover {
+    -fx-background-color: #2A2750;
+}
+
+.button-news {
+    -fx-border-color: #6D4FC4;
+    -fx-text-fill: #C7B9F5;
+}
+
+.button-danger {
+    -fx-border-color: #E24B4A;
+    -fx-text-fill: #FF8C8B;
+}
+
+.toggle-button {
+    -fx-background-color: #2A3040;
+    -fx-text-fill: #C5CBDA;
+    -fx-background-radius: 6px;
+    -fx-padding: 3 10;
+    -fx-font-size: 11px;
+    -fx-cursor: hand;
+}
+.toggle-button:selected {
+    -fx-background-color: #1F4F6B;
+    -fx-text-fill: #6FC9FF;
+    -fx-border-color: #2C7FB0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 6px;
+}
+
+/* === Tabs === */
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: transparent;
+}
+.tab-pane .tab {
+    -fx-background-color: #1b1f2a;
+    -fx-background-radius: 8px 8px 0 0;
+    -fx-padding: 6 16;
+}
+.tab-pane .tab:selected {
+    -fx-background-color: #2A3040;
+}
+.tab-pane .tab-label {
+    -fx-text-fill: #8B93A7;
+    -fx-font-size: 12px;
+}
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+}
+.tab-pane .tab-content-area {
+    -fx-background-color: #161a24;
+    -fx-background-radius: 0 0 10px 10px;
+}
+
+/* === Alert cards === */
+.alert-card {
+    -fx-background-color: #1f2430;
+    -fx-background-radius: 10px;
+    -fx-padding: 12;
+    -fx-border-width: 0 0 0 4px;
+    -fx-border-radius: 10px;
+}
+.alert-card.hot     { -fx-border-color: #1D9E75; }
+.alert-card.warn    { -fx-border-color: #E0A642; }
+.alert-card.danger  { -fx-border-color: #E24B4A; }
+.alert-card.info    { -fx-border-color: #378ADD; }
+
+.alert-coin-name {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+}
+
+.alert-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+.alert-label.hot    { -fx-text-fill: #1D9E75; }
+.alert-label.warn   { -fx-text-fill: #E0A642; }
+.alert-label.danger { -fx-text-fill: #E24B4A; }
+.alert-label.info   { -fx-text-fill: #378ADD; }
+
+.alert-msg {
+    -fx-font-size: 11px;
+    -fx-text-fill: #B0B6C5;
+}
+
+.alert-time {
+    -fx-font-size: 10px;
+    -fx-text-fill: #5F6679;
+}
+
+/* === Tags / chips === */
+.tag {
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-padding: 2 8;
+    -fx-background-radius: 4px;
+}
+.tag-green  { -fx-background-color: #16331F; -fx-text-fill: #5FE3A0; }
+.tag-red    { -fx-background-color: #3A1B1B; -fx-text-fill: #FF8C8B; }
+.tag-amber  { -fx-background-color: #3A2E13; -fx-text-fill: #F0C36A; }
+.tag-blue   { -fx-background-color: #122B3D; -fx-text-fill: #6FC9FF; }
+.tag-purple { -fx-background-color: #251F40; -fx-text-fill: #B7A8FF; }
+.tag-gray   { -fx-background-color: #2A3040; -fx-text-fill: #9AA2B6; }
+
+/* === Hedge panel === */
+.hedge-panel {
+    -fx-background-color: #161b26;
+    -fx-background-radius: 8px;
+    -fx-padding: 10;
+    -fx-border-color: #2A3040;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1px;
+}
+.hedge-title {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #B7A8FF;
+}
+.hedge-advice-text {
+    -fx-font-size: 11px;
+    -fx-text-fill: #C5CBDA;
+    -fx-wrap-text: true;
+}
+.hedge-stat-card {
+    -fx-background-color: #1f2430;
+    -fx-background-radius: 6px;
+    -fx-padding: 6 10;
+    -fx-border-color: #2A3040;
+    -fx-border-radius: 6px;
+    -fx-border-width: 1px;
+}
+.hedge-stat-label {
+    -fx-font-size: 9px;
+    -fx-text-fill: #6E7689;
+    -fx-font-weight: bold;
+}
+.hedge-stat-value {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+}
+
+/* === Watchlist rows === */
+.watch-row {
+    -fx-background-color: #1f2430;
+    -fx-background-radius: 8px;
+    -fx-padding: 8 12;
+    -fx-border-color: #2A3040;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1px;
+}
+.watch-coin {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+}
+.watch-price {
+    -fx-font-size: 10px;
+    -fx-text-fill: #8B93A7;
+}
+
+.score-pill {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 3 10;
+    -fx-background-radius: 6px;
+}
+.score-pill.hot    { -fx-background-color: #16331F; -fx-text-fill: #5FE3A0; }
+.score-pill.warn   { -fx-background-color: #1F4F6B; -fx-text-fill: #6FC9FF; }
+.score-pill.low    { -fx-background-color: #3A2E13; -fx-text-fill: #F0C36A; }
+
+/* === Generic color text === */
+.text-up   { -fx-text-fill: #1D9E75; }
+.text-down { -fx-text-fill: #E24B4A; }
+.text-neutral { -fx-text-fill: #8B93A7; }
+
+/* === Scroll panes === */
+.scroll-pane, .scroll-pane > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+.scroll-pane .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 10px;
+}
+.scroll-pane .scroll-bar:vertical .thumb {
+    -fx-background-color: #394154;
+    -fx-background-radius: 5px;
+}
+
+/* === Settings === */
+.settings-section {
+    -fx-background-color: #1f2430;
+    -fx-background-radius: 10px;
+    -fx-padding: 14;
+    -fx-border-color: #2A3040;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1px;
+}
+.settings-section-title {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #8B93A7;
+}
+.settings-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #C5CBDA;
+}
+
+.text-field, .combo-box, .spinner {
+    -fx-background-color: #2A3040;
+    -fx-text-fill: #E6E8EE;
+    -fx-background-radius: 6px;
+    -fx-border-color: #394154;
+    -fx-border-radius: 6px;
+}
+.combo-box .list-cell {
+    -fx-text-fill: #E6E8EE;
+    -fx-background-color: #2A3040;
+}
+
+.progress-bar > .bar {
+    -fx-background-color: #378ADD;
+    -fx-background-radius: 4px;
+}
+.progress-bar > .track {
+    -fx-background-color: #2A3040;
+    -fx-background-radius: 4px;
+}
+
+.separator *.line {
+    -fx-border-color: #2A3040;
+}
+
+/* === Results / track record tab === */
+.result-card {
+    -fx-background-color: #1f2430;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1px;
+    -fx-border-color: #2A3040;
+}
+.result-card.correct { -fx-border-color: #1D9E75; }
+.result-card.incorrect { -fx-border-color: #E24B4A; }
+.result-card.flat { -fx-border-color: #E0A642; }
+.result-card.pending { -fx-border-color: #378ADD; }
+
+.result-status-pill {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 3px 10px;
+    -fx-background-radius: 12px;
+}
+.result-status-pill.correct   { -fx-background-color: #16331F; -fx-text-fill: #5FE3A0; }
+.result-status-pill.incorrect { -fx-background-color: #3A1B1B; -fx-text-fill: #FF8C8B; }
+.result-status-pill.flat      { -fx-background-color: #3A2E13; -fx-text-fill: #F0C36A; }
+.result-status-pill.pending   { -fx-background-color: #1F4F6B; -fx-text-fill: #6FC9FF; }
+
+.accuracy-big-number {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+}
